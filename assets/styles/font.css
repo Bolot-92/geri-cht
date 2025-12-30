@@ -1,0 +1,59 @@
+@font-face {
+    font-family: 'Cormorant Upright';
+    src: url('../fonts/CormorantUpright-SemiBold.eot');
+    src: url('../fonts/CormorantUpright-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/CormorantUpright-SemiBold.woff2') format('woff2'),
+        url('../fonts/CormorantUpright-SemiBold.woff') format('woff'),
+        url('../fonts/CormorantUpright-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cormorant Upright';
+    src: url('../fonts/CormorantUpright-Regular.eot');
+    src: url('../fonts/CormorantUpright-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/CormorantUpright-Regular.woff2') format('woff2'),
+        url('../fonts/CormorantUpright-Regular.woff') format('woff'),
+        url('../fonts/CormorantUpright-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cormorant Upright';
+    src: url('../fonts/CormorantUpright-Bold.eot');
+    src: url('../fonts/CormorantUpright-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/CormorantUpright-Bold.woff2') format('woff2'),
+        url('../fonts/CormorantUpright-Bold.woff') format('woff'),
+        url('../fonts/CormorantUpright-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Open Sans';
+    src: url('../fonts/OpenSans-SemiBold.eot');
+    src: url('../fonts/OpenSans-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/OpenSans-SemiBold.woff2') format('woff2'),
+        url('../fonts/OpenSans-SemiBold.woff') format('woff'),
+        url('../fonts/OpenSans-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Open Sans';
+    src: url('../fonts/OpenSans-Regular.eot');
+    src: url('../fonts/OpenSans-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/OpenSans-Regular.woff2') format('woff2'),
+        url('../fonts/OpenSans-Regular.woff') format('woff'),
+        url('../fonts/OpenSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
